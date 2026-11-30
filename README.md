@@ -1,24 +1,31 @@
-# Eswara Manikanta Perumalla
+<!-- Profile for github.com/Eswar021 -->
+<div align="center">
+  <h1>Eswara Manikanta Perumalla</h1>
+  <p><strong>Applied AI · Backend · Data Engineering</strong></p>
+  <p>Technology Analyst at FIS &nbsp;·&nbsp; Chennai, India</p>
+  <p><a href="https://www.linkedin.com/in/eswar021/">LinkedIn</a> &nbsp;·&nbsp; <a href="#selected-projects">Selected projects</a></p>
+</div>
 
-I build AI applications that connect data, backend services and the people who use them.
+I build systems that turn messy inputs into something people can work with: a report, a chart, a script or a next action. The design question I keep coming back to is where a model adds judgment and where a plain rule gives a better answer.
 
-I'm a **Technology Analyst at FIS**, working across production fintech engineering and internal AI initiatives. My work includes a leadership-intelligence platform with nine LangGraph agent endpoints on Azure Functions, Spark/PySpark workflows in Databricks, and developer-facing tools using FastAPI and MCP. I take projects across requirements, data context, APIs, interfaces, testing and internal deployment.
+## Selected projects
 
-## Selected independent projects
+### [AI News Pipeline](https://github.com/Eswar021/ai-news-pipeline)
 
-| Project | What I built |
-| --- | --- |
-| [AI News Pipeline](https://github.com/Eswar021/ai-news-pipeline) | A Python pipeline that collects news and research, normalizes and clusters sources, runs LLM analysis, and generates video scripts. |
-| [Multi-Agent Data Analyst](https://github.com/Eswar021/Autonomous-Multi-Agentic-system-AI-Data-Analyst-Public) | Dataset profiling, analysis planning, KPI computation and chart generation, with generated code and run artifacts available for inspection. |
-| [Autonomous AI Web Developer](https://github.com/Eswar021/Autonomous_AI_WebDeveloper) | A prompt-to-website workflow that coordinates agents and tools, with conversational context for iterative changes. |
-| [AI Equity Research Agent](https://github.com/Eswar021/ai-equity-research-agent) | Research collection, company-signal extraction and evidence packages with source URLs. |
+`Collect → normalize → cluster → analyze → write`
 
-## How I work
+A Python pipeline that brings together news and research, groups coverage of the same story, and generates video scripts from the resulting analysis. The public repository shows the workflow through script generation.
 
-I like the decisions behind a working system: what needs an LLM, what should stay deterministic, and how to make failures visible and recoverable. My projects span backend development, data processing, agent orchestration and user interfaces.
+| Project | What you can explore |
+| :--- | :--- |
+| [Multi-Agent Data Analyst](https://github.com/Eswar021/Autonomous-Multi-Agentic-system-AI-Data-Analyst-Public) | From a CSV, Excel or Parquet file to an analysis plan, KPIs and charts, with inspectable run artifacts. |
+| [Autonomous AI Web Developer](https://github.com/Eswar021/Autonomous_AI_WebDeveloper) | An agent prototype that builds websites from plain-language requests and supports iterative edits. [See example outputs](https://github.com/Eswar021/WEB-DEV-AI_Autonomous_AI_WebDeveloper_Project_Showcase). |
+| [AI Equity Research Agent](https://github.com/Eswar021/ai-equity-research-agent) | A research tool that extracts company signals and assembles evidence with source links. |
 
-**Core tools:** Python, SQL, LangGraph, FastAPI, Django, Streamlit, Spark/PySpark, Databricks, Azure and AWS.
+These are independent projects I’m continuing to develop.
 
-Based in **Chennai, India**. Interested in applied AI, backend/software and data engineering roles, including remote roles that hire in India.
+## At FIS
 
-[Connect on LinkedIn](https://www.linkedin.com/in/eswar021/)
+I work on prepaid payments and internal AI initiatives. I took a leadership intelligence platform through internal deployment, covering the data, APIs, validation and Streamlit interface. It runs nine LangGraph agent endpoints on Azure Functions. My other work includes Spark/PySpark workflows in Databricks and developer tools built with FastAPI and MCP.
+
+**Tools I use:** Python · SQL · LangGraph · FastAPI · Spark/PySpark · Databricks · Azure · AWS
