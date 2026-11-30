@@ -3,7 +3,7 @@
   <h1>Eswara Manikanta Perumalla</h1>
   <p><strong>Applied AI · Backend · Data Engineering</strong></p>
   <p>Technology Analyst at FIS &nbsp;·&nbsp; Chennai, India</p>
-  <p><a href="https://www.linkedin.com/in/eswar021/">LinkedIn</a> &nbsp;·&nbsp; <a href="#selected-projects">Selected projects</a></p>
+  <p><a href="https://www.linkedin.com/in/eswar021/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://eswar021.github.io/Manikanta-DataScientist/">Portfolio</a> &nbsp;·&nbsp; <a href="#selected-projects">Selected projects</a></p>
 </div>
 
 I build systems that turn messy inputs into something people can work with: a report, a chart, a script or a next action. The design question I keep coming back to is where a model adds judgment and where a plain rule gives a better answer.
